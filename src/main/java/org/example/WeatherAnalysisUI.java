@@ -109,8 +109,8 @@ public class WeatherAnalysisUI extends Application {
         yAxis.setLabel("Tiempo (nanosegundos)");
 
         chart = new BarChart<>(xAxis, yAxis);
-        chart.setTitle("Comparación de Tiempos de Ordenamiento");
-        chart.setLegendVisible(true);
+        chart.setTitle("Comparación Tiempos de Ordenamiento");
+        chart.setLegendVisible(false);
         chart.setAnimated(false);
 
         chart.setCategoryGap(20);    // Espacio entre grupos de algoritmos
@@ -308,7 +308,7 @@ public class WeatherAnalysisUI extends Application {
 
         // Actualizar gráfica
         chart.getData().clear();
-        chart.getData().addAll(seriesNano, seriesMillis);
+        chart.getData().addAll(seriesMillis);
 
         applyChartStyles();
 
